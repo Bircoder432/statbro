@@ -1,0 +1,14 @@
+[package]
+name = "statbro"
+version = "0.1.0"
+edition = "2024"
+description = "Browse HTTP static file servers via skim"
+license = "MIT"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "blocking"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+scraper = "0.20"
+skim = "0.14"
+url = "2.5"
+anyhow = "1.0"
